@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "name": "Buty zimowe Ofstar",
+        "price": 20799,
+        "imageUrl": ""
+    },
+    {
+        "id": "2",
+        "name": "Spodnie dresowe Amber",
+        "price": 16999,
+        "imageUrl": ""
+    },
+    {
+        "id": "3",
+        "name": "Czapka z daszkiem Angelico",
+        "price": 8999,
+        "imageUrl": ""
+    },
+    {
+        "id": "4",
+        "name": "Bluza z kapturem Nadiva",
+        "price": 35999,
+        "imageUrl": ""
+    },
+    {
+        "id": "5",
+        "name": "Skarpety Big John",
+        "price": 5699,
+        "imageUrl": ""
+    }
+]
